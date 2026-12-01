@@ -2,8 +2,8 @@ name: GitHub Activity Graph
 
 on:
   schedule:
-    - cron: '0 */12 * * *' # Har 12 ghante mein auto-update hoga
-  workflow_dispatch:       # Manual run karne ke liye
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -25,3 +25,5 @@ jobs:
           username: prajapatiprachi682-web
           theme: tokyo-night
           hide_border: true
+          branch: main
+          output: github-readme-activity-graph.svg
