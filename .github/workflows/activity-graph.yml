@@ -17,13 +17,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate GitHub Activity Graph
-        uses: ashutosh00710/github-readme-activity-graph@main
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          username: prajapatiprachi682-web
-          theme: tokyo-night
-          hide_border: true
-          branch: main
-          output: github-readme-activity-graph.svg
+      - name: Download Activity Graph SVG
+        run: |
+          curl -fSL "https://github-readme-activity-graph.vercel.app/graph?username=prajapatiprachi682-web&theme=tokyo-night&hide_border=true" -o github-readme-activity-graph.svg
+
+      - name: Commit and Push Graph
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add github-readme-activity-graph.svg
+          git diff --staged --quiet || git commit -m "Update GitHub Activity Graph"
+          git push
