@@ -242,8 +242,9 @@ https://github.com/prajapatiprachi682-web/react-todo-app
 ---
 ## 📈 Contribution Graph
 
-[![Prachi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=prajapatiprachi682-web&theme=tokyo-night&hide_border=true)](https://github.com/prajapatiprachi682-web)
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prajapatiprachi682-web&theme=tokyonight" alt="Prachi's GitHub Activity Graph" />
+</p>
 ## ⭐ Thanks for visiting my profile!
 
 If you like my work, don't forget to ⭐ my repositories.
